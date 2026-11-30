@@ -1,0 +1,169 @@
+.wp-block-aosp-brand-color {
+	.afb-brand-color__preview,
+	.afb-brand-color__card,
+	.afb-brand-color__button {
+		display: grid;
+		grid-template-columns: minmax(7rem, 10rem) minmax(0, 1fr);
+		gap: 1.25rem;
+		align-items: stretch;
+		width: 100%;
+		padding: 1rem;
+		border: 1px solid #d5d5d5;
+		border-radius: 0.5rem;
+		background: #fff;
+		color: #1e1e1e;
+		text-align: left;
+	}
+
+	button.afb-brand-color__card,
+	button.afb-brand-color__button {
+		cursor: pointer;
+		font: inherit;
+		transition:
+			border-color 150ms ease,
+			box-shadow 150ms ease;
+
+		&:hover {
+			border-color: #555;
+		}
+
+		&:focus-visible {
+			outline: 3px solid #2271b1;
+			outline-offset: 3px;
+		}
+	}
+
+	.afb-brand-color__card.is-copied,
+	.afb-brand-color__button.is-copied,
+	.afb-brand-color__copy-action.is-copied {
+		border-color: #16803c;
+		box-shadow: 0 0 0 2px #16803c;
+	}
+
+	.afb-brand-color__card.is-copy-error,
+	.afb-brand-color__button.is-copy-error,
+	.afb-brand-color__copy-action.is-copy-error {
+		border-color: #b32d2e;
+		box-shadow: 0 0 0 2px #b32d2e;
+	}
+
+	.afb-brand-color__swatch {
+		position: relative;
+		display: block;
+		min-height: 8rem;
+		border: 1px solid rgb(0 0 0 / 12%);
+		border-radius: 0.25rem;
+		overflow: hidden;
+	}
+
+	.afb-brand-color__text-label {
+		position: absolute;
+		bottom: 0.75rem;
+		left: 0.75rem;
+		max-width: calc(100% - 5.5rem);
+	}
+
+	.afb-brand-color__copy-actions {
+		position: absolute;
+		right: 0.5rem;
+		bottom: 0.5rem;
+		display: flex;
+		gap: 0.35rem;
+		opacity: 0;
+		transition: opacity 150ms ease;
+	}
+
+	.afb-brand-color__swatch:hover .afb-brand-color__copy-actions,
+	.afb-brand-color__swatch:focus-within .afb-brand-color__copy-actions {
+		opacity: 1;
+	}
+
+	.afb-brand-color__copy-action {
+		display: inline-flex;
+		width: 2rem;
+		height: 2rem;
+		align-items: center;
+		justify-content: center;
+		padding: 0;
+		border: 1px solid #333;
+		border-radius: 50%;
+		background: #fff;
+		color: #111;
+		cursor: pointer;
+		font: inherit;
+		font-size: 0.75rem;
+		font-weight: 700;
+
+		&:focus-visible {
+			outline: 2px solid #111;
+			outline-offset: 2px;
+		}
+	}
+
+	.afb-brand-color__content {
+		display: flex;
+		min-width: 0;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.5rem;
+	}
+
+	.afb-brand-color__name {
+		font-size: 1.15rem;
+	}
+
+	.afb-brand-color__guidelines {
+		white-space: pre-line;
+	}
+
+	.afb-brand-color__values {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.5rem;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.afb-brand-color__instruction {
+		font-size: 0.875rem;
+		opacity: 0.75;
+	}
+
+	.afb-brand-color__feedback {
+		min-height: 1.25em;
+		font-weight: 600;
+	}
+
+	.afb-brand-color__copy-action.is-copied {
+		background: #16803c;
+		color: #fff;
+	}
+
+	.afb-brand-color__copy-action.is-copy-error {
+		background: #b32d2e;
+		color: #fff;
+	}
+
+	.is-copied .afb-brand-color__feedback {
+		color: #16803c;
+	}
+
+	.is-copy-error .afb-brand-color__feedback {
+		color: #b32d2e;
+	}
+
+	@media (max-width: 600px) {
+		.afb-brand-color__preview,
+		.afb-brand-color__card,
+		.afb-brand-color__button {
+			grid-template-columns: minmax(5rem, 7rem) minmax(0, 1fr);
+			gap: 0.75rem;
+			padding: 0.75rem;
+		}
+	}
+
+	@media (hover: none) {
+		.afb-brand-color__copy-actions {
+			opacity: 1;
+		}
+	}
+}

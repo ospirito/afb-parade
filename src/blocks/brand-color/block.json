@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aosp/brand-color",
+	"version": "1.0.0",
+	"title": "Brand Color Swatch",
+	"category": "design",
+	"icon": "art",
+	"description": "Displays a brand color and its usage guidelines. Visitors can click to copy its hex value.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "afb-parade",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": "Brand color"
+		},
+		"hex": {
+			"type": "string",
+			"default": "#F36523"
+		},
+		"useTextColor": {
+			"type": "boolean",
+			"default": false
+		},
+		"textHex": {
+			"type": "string",
+			"default": "#FFFFFF"
+		},
+		"guidelines": {
+			"type": "string",
+			"default": ""
+		}
+	}
+}

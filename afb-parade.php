@@ -67,7 +67,7 @@ add_action('enqueue_block_editor_assets', 'afb_shortlink_enqueue_block_editor_as
 
 function aosp_afb_parade_block_init()
 {
-	$staticBlocksToRegister = ["leader-bio"];
+	$staticBlocksToRegister = ["leader-bio", "brand-color"];
 	$dynamicBlocksToRegister = ["conditional-query-params" => 'conditional_query_param_callback'];
 
 	foreach ($staticBlocksToRegister as $dir) {
