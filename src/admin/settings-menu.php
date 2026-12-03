@@ -1,6 +1,7 @@
 <?php
 require_once(__DIR__."/gads-conversion-settings.php");
 require_once(__DIR__."/meta-ads-conversion-settings.php");
+require_once(__DIR__."/spotify-ads-conversion-settings.php");
 require_once(__DIR__."/shortlink-settings.php");
 
 class AFBP_Settings{
@@ -48,6 +49,7 @@ if ( is_admin() ) {
 	$afbp_settings = new AFBP_Settings();
     $google_ads_conversions = new AFBP_GoogleAdsConversions();
 	$meta_ads_conversions = new AFBP_MetaAdsConversions();
+    $spotify_ads_conversions = new AFBP_SpotifyAdsConversions();
 	$shortlink_settings = new AFBP_ShortlinkSettings();
 }
 ?>
